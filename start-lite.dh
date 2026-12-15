@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+export CTI_LITE=1
+exec "$(dirname "$0")/start.dh" "$@"

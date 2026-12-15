@@ -1,0 +1,10 @@
+services:
+  cti:
+    # Mount only workspace data used in Lite, even when switching from Full.
+    volumes: !override
+      - "${CTI_STATE_DIR}/database:/opt/odysafe/ODYSAFE-CTI/cti-platform/database"
+      - "${CTI_STATE_DIR}/uploads:/opt/odysafe/ODYSAFE-CTI/cti-platform/uploads"
+      - "${CTI_STATE_DIR}/outputs:/opt/odysafe/ODYSAFE-CTI/cti-platform/outputs"
+      - "${CTI_STATE_DIR}/zettelforge:/opt/odysafe/ODYSAFE-CTI/cti-platform/data/zettelforge"
+      - "${CTI_STATE_DIR}/cache:/opt/odysafe/ODYSAFE-CTI/cti-platform/modules/cache"
+      - "${CTI_STATE_DIR}/ssl:/opt/odysafe/ODYSAFE-CTI/cti-platform/ssl"
